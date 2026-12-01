@@ -1,0 +1,17 @@
+{
+  "name": "function-call-spy-utils",
+  "version": "0.1.0",
+  "description": "Records each call to a function, including args, result, error, and time.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {}
+}
